@@ -1,0 +1,10 @@
+@'
+streamlit==1.48.1
+requests
+beautifulsoup4
+lxml==6.0.0
+pandas
+python-dateutil
+selenium
+undetected-chromedriver
+'@ | Out-File -Encoding UTF8 requirements.txt
